@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stack | Code &amp; Craft Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#cf82ff",
+              "surface-tint": "#b1a1ff",
+              "on-secondary": "#004352",
+              "on-secondary-fixed": "#003a47",
+              "surface-variant": "#23262c",
+              "on-tertiary-fixed-variant": "#5c008b",
+              "background": "#0c0e12",
+              "primary-container": "#a491ff",
+              "error-dim": "#d73357",
+              "secondary-container": "#00677e",
+              "tertiary-fixed": "#d896ff",
+              "primary-dim": "#7755ff",
+              "on-error-container": "#ffb2b9",
+              "outline": "#74757a",
+              "outline-variant": "#46484d",
+              "primary-fixed-dim": "#9680ff",
+              "on-tertiary-fixed": "#2a0043",
+              "secondary": "#00d2fd",
+              "on-secondary-fixed-variant": "#00586c",
+              "on-error": "#490013",
+              "secondary-fixed": "#79dfff",
+              "inverse-primary": "#613ae9",
+              "secondary-fixed-dim": "#1cd5ff",
+              "surface-container-lowest": "#000000",
+              "tertiary-dim": "#af25fe",
+              "tertiary": "#cc7aff",
+              "surface": "#0c0e12",
+              "secondary-dim": "#00c3eb",
+              "surface-container-highest": "#23262c",
+              "on-surface-variant": "#aaabb0",
+              "on-background": "#f6f6fc",
+              "surface-dim": "#0c0e12",
+              "inverse-on-surface": "#53555a",
+              "error": "#ff6e84",
+              "surface-container": "#171a1f",
+              "on-primary-container": "#230075",
+              "tertiary-container": "#aa19f9",
+              "on-surface": "#f6f6fc",
+              "surface-bright": "#292c32",
+              "error-container": "#a70138",
+              "surface-container-high": "#1d2025",
+              "surface-container-low": "#111318",
+              "on-tertiary": "#360055",
+              "inverse-surface": "#f9f9ff",
+              "on-primary": "#2f0095",
+              "on-tertiary-container": "#ffffff",
+              "on-primary-fixed-variant": "#2c008f",
+              "on-secondary-container": "#eefaff",
+              "primary": "#b1a1ff",
+              "on-primary-fixed": "#000000",
+              "primary-fixed": "#a491ff"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(35, 38, 44, 0.4);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface-container-highest/60 backdrop-blur-xl">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-[#f6f6fc] tracking-tighter font-headline">
+                Code &amp; Craft
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-bold tracking-tight">
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Projects</a>
+<a class="text-[#b1a1ff] border-b-2 border-[#b1a1ff] pb-1 hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Stack</a>
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Experience</a>
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Contact</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm Active:scale-95 transition-transform">
+                Resume
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-8 max-w-7xl mx-auto">
+<!-- Hero Section for Stack -->
+<header class="mb-20">
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-6">
+                Technical <br/>
+<span class="text-secondary">Ecosystem.</span>
+</h1>
+<p class="max-w-2xl text-on-surface-variant text-lg leading-relaxed">
+                A modular approach to full-stack engineering. Focused on scalable architectures, type-safety, and high-performance cloud infrastructure.
+            </p>
+</header>
+<!-- Bento Grid Layout for Tech Stack -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Language & Core Mastery (Large Block) -->
+<div class="md:col-span-8 bg-surface-container-low p-8 rounded-xl relative overflow-hidden group">
+<div class="relative z-10">
+<h2 class="font-headline text-2xl font-bold mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+                        Core Development
+                    </h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<!-- Skill Item -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="font-label font-bold text-on-surface">React &amp; Next.js</span>
+<span class="text-xs font-label text-secondary">Expert</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[95%]"></div>
+</div>
+<p class="text-xs text-on-surface-variant font-body">SSR, CSR, and high-fidelity UI components.</p>
+</div>
+<!-- Skill Item -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="font-label font-bold text-on-surface">Node.js / TypeScript</span>
+<span class="text-xs font-label text-secondary">Expert</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[90%]"></div>
+</div>
+<p class="text-xs text-on-surface-variant font-body">Type-safe APIs and distributed services.</p>
+</div>
+<!-- Skill Item -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="font-label font-bold text-on-surface">Python / Django</span>
+<span class="text-xs font-label text-primary">Advanced</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[82%]"></div>
+</div>
+<p class="text-xs text-on-surface-variant font-body">Data processing and rapid prototyping.</p>
+</div>
+<!-- Skill Item -->
+<div class="space-y-3">
+<div class="flex justify-between items-end">
+<span class="font-label font-bold text-on-surface">Go (Golang)</span>
+<span class="text-xs font-label text-tertiary">Mid-Senior</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[65%]"></div>
+</div>
+<p class="text-xs text-on-surface-variant font-body">Concurrent microservices and CLI tools.</p>
+</div>
+</div>
+</div>
+<!-- Background Decorative Gradient -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/5 blur-[120px] rounded-full -mr-20 -mt-20"></div>
+</div>
+<!-- Cloud & Infrastructure (Narrow Block) -->
+<div class="md:col-span-4 bg-surface-container p-8 rounded-xl border-t-2 border-transparent hover:border-secondary transition-all duration-300">
+<h2 class="font-headline text-2xl font-bold mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="cloud">cloud</span>
+                    DevOps
+                </h2>
+<div class="space-y-8">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined text-on-surface" data-icon="settings_ethernet">settings_ethernet</span>
+</div>
+<div class="flex-1">
+<span class="block font-label font-bold text-sm">AWS (EC2, S3, Lambda)</span>
+<div class="h-1 mt-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[85%]"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined text-on-surface" data-icon="dock">dock</span>
+</div>
+<div class="flex-1">
+<span class="block font-label font-bold text-sm">Docker &amp; Kubernetes</span>
+<div class="h-1 mt-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[78%]"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 flex items-center justify-center bg-surface-container-high rounded-lg">
+<span class="material-symbols-outlined text-on-surface" data-icon="alt_route">alt_route</span>
+</div>
+<div class="flex-1">
+<span class="block font-label font-bold text-sm">Terraform (IaC)</span>
+<div class="h-1 mt-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[70%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Database Architectures (Floating Glass Block) -->
+<div class="md:col-span-4 glass-card p-8 rounded-xl">
+<h2 class="font-headline text-2xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="database">database</span>
+                    Data Layer
+                </h2>
+<ul class="space-y-4">
+<li class="flex justify-between items-center border-b border-outline-variant/10 pb-2">
+<span class="font-body text-on-surface">PostgreSQL</span>
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-highest rounded text-tertiary-fixed-dim">95%</span>
+</li>
+<li class="flex justify-between items-center border-b border-outline-variant/10 pb-2">
+<span class="font-body text-on-surface">Redis</span>
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-highest rounded text-tertiary-fixed-dim">90%</span>
+</li>
+<li class="flex justify-between items-center border-b border-outline-variant/10 pb-2">
+<span class="font-body text-on-surface">MongoDB</span>
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-highest rounded text-tertiary-fixed-dim">80%</span>
+</li>
+<li class="flex justify-between items-center border-b border-outline-variant/10 pb-2">
+<span class="font-body text-on-surface">Elasticsearch</span>
+<span class="text-[10px] px-2 py-0.5 bg-surface-container-highest rounded text-tertiary-fixed-dim">65%</span>
+</li>
+</ul>
+</div>
+<!-- Design & Prototyping (Asymmetric Large Block) -->
+<div class="md:col-span-8 bg-surface-container-high p-8 rounded-xl flex flex-col md:flex-row gap-10">
+<div class="flex-1">
+<h2 class="font-headline text-2xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="palette">palette</span>
+                        Design Engineering
+                    </h2>
+<p class="text-on-surface-variant mb-6 text-sm">Bridging the gap between high-end visual design and technical implementation.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-background rounded-full text-xs font-label text-on-surface border border-outline-variant/20">Figma Mastery</span>
+<span class="px-4 py-2 bg-background rounded-full text-xs font-label text-on-surface border border-outline-variant/20">Tailwind CSS</span>
+<span class="px-4 py-2 bg-background rounded-full text-xs font-label text-on-surface border border-outline-variant/20">Framermotion</span>
+<span class="px-4 py-2 bg-background rounded-full text-xs font-label text-on-surface border border-outline-variant/20">Three.js</span>
+<span class="px-4 py-2 bg-background rounded-full text-xs font-label text-on-surface border border-outline-variant/20">WebGL</span>
+</div>
+</div>
+<div class="w-full md:w-48 bg-surface-container-highest rounded-lg flex items-center justify-center p-4">
+<div class="text-center">
+<div class="text-4xl font-headline font-black text-primary mb-1">UI/UX</div>
+<div class="text-[10px] font-label tracking-widest uppercase text-on-surface-variant">Architecture</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Code Snippet Section -->
+<section class="mt-24 space-y-8">
+<h3 class="font-headline text-3xl font-bold">The Signature Approach</h3>
+<div class="bg-surface-container-highest/60 backdrop-blur-xl rounded-xl p-8 border border-outline-variant/10 shadow-2xl">
+<div class="flex gap-2 mb-6">
+<div class="w-3 h-3 rounded-full bg-error/40"></div>
+<div class="w-3 h-3 rounded-full bg-secondary/40"></div>
+<div class="w-3 h-3 rounded-full bg-primary/40"></div>
+</div>
+<code class="block font-mono text-sm leading-relaxed space-y-2">
+<div class="text-on-surface-variant"><span class="text-tertiary">async function</span> <span class="text-secondary">initializeArchitect</span>() {</div>
+<div class="pl-4 text-on-surface-variant"> <span class="text-tertiary">const</span> stack = <span class="text-primary-container">await</span> fetchStack(<span class="text-secondary">'full-stack'</span>);</div>
+<div class="pl-4 text-on-surface-variant"> <span class="text-primary-container">return</span> stack.<span class="text-secondary">map</span>(skill =&gt; ({</div>
+<div class="pl-8 text-on-surface-variant"> ...skill,</div>
+<div class="pl-8 text-on-surface-variant"> performance: <span class="text-secondary">'optimized'</span>,</div>
+<div class="pl-8 text-on-surface-variant"> scalability: <span class="text-secondary">'infinite'</span></div>
+<div class="pl-4 text-on-surface-variant"> }));</div>
+<div class="text-on-surface-variant">}</div>
+</code>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-[#0c0e12]">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="text-lg font-bold text-[#f6f6fc] font-headline">
+                Code &amp; Craft
+            </div>
+<div class="text-[#f6f6fc]/60 font-body text-sm text-center md:text-left">
+                © 2024 Code &amp; Craft. Built with Kinetic Precision.
+            </div>
+<div class="flex gap-6">
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-colors hover:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+</a>
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-colors hover:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="code" style="font-variation-settings: 'FILL' 1;">code</span>
+</a>
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-colors hover:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

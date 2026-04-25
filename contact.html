@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Collaboration | Code &amp; Craft</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#cf82ff",
+              "surface-tint": "#b1a1ff",
+              "on-secondary": "#004352",
+              "on-secondary-fixed": "#003a47",
+              "surface-variant": "#23262c",
+              "on-tertiary-fixed-variant": "#5c008b",
+              "background": "#0c0e12",
+              "primary-container": "#a491ff",
+              "error-dim": "#d73357",
+              "secondary-container": "#00677e",
+              "tertiary-fixed": "#d896ff",
+              "primary-dim": "#7755ff",
+              "on-error-container": "#ffb2b9",
+              "outline": "#74757a",
+              "outline-variant": "#46484d",
+              "primary-fixed-dim": "#9680ff",
+              "on-tertiary-fixed": "#2a0043",
+              "secondary": "#00d2fd",
+              "on-secondary-fixed-variant": "#00586c",
+              "on-error": "#490013",
+              "secondary-fixed": "#79dfff",
+              "inverse-primary": "#613ae9",
+              "secondary-fixed-dim": "#1cd5ff",
+              "surface-container-lowest": "#000000",
+              "tertiary-dim": "#af25fe",
+              "tertiary": "#cc7aff",
+              "surface": "#0c0e12",
+              "secondary-dim": "#00c3eb",
+              "surface-container-highest": "#23262c",
+              "on-surface-variant": "#aaabb0",
+              "on-background": "#f6f6fc",
+              "surface-dim": "#0c0e12",
+              "inverse-on-surface": "#53555a",
+              "error": "#ff6e84",
+              "surface-container": "#171a1f",
+              "on-primary-container": "#230075",
+              "tertiary-container": "#aa19f9",
+              "on-surface": "#f6f6fc",
+              "surface-bright": "#292c32",
+              "error-container": "#a70138",
+              "surface-container-high": "#1d2025",
+              "surface-container-low": "#111318",
+              "on-tertiary": "#360055",
+              "inverse-surface": "#f9f9ff",
+              "on-primary": "#2f0095",
+              "on-tertiary-container": "#ffffff",
+              "on-primary-fixed-variant": "#2c008f",
+              "on-secondary-container": "#eefaff",
+              "primary": "#b1a1ff",
+              "on-primary-fixed": "#000000",
+              "primary-fixed": "#a491ff"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(35, 38, 44, 0.4);
+        backdrop-filter: blur(20px);
+      }
+      .kinetic-shadow {
+        box-shadow: 0 20px 40px -10px rgba(177, 161, 255, 0.08);
+      }
+      .custom-ease {
+        transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.1);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface-container-highest/60 backdrop-blur-xl no-border tonal-shift flat-no-shadows">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-[#f6f6fc] tracking-tighter font-headline">Code &amp; Craft</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors" href="#">Projects</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors" href="#">Stack</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors" href="#">Experience</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight text-[#b1a1ff] border-b-2 border-[#b1a1ff] pb-1" href="#">Contact</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary-fixed font-label font-bold py-2 px-6 rounded-full custom-ease active:scale-95 transition-all">
+                Resume
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto overflow-hidden">
+<!-- Hero Section: Intentional Asymmetry -->
+<section class="mb-24 md:mb-32">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-8">
+<span class="font-label text-secondary uppercase tracking-[0.2em] text-sm mb-4 block">Availability: Q4 2024</span>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] text-on-surface mb-8">
+                        Let's Build <br/>
+<span class="text-primary italic">Something</span> Together.
+                    </h1>
+<p class="font-body text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                        Currently seeking high-impact collaborations. Whether it's a zero-to-one startup or scaling a complex enterprise architecture, I'm ready to ship.
+                    </p>
+</div>
+<div class="lg:col-span-4 hidden lg:flex justify-end">
+<div class="relative w-48 h-48 rounded-full border border-outline-variant/30 flex items-center justify-center animate-spin-slow">
+<svg class="absolute w-full h-full p-4" viewbox="0 0 100 100">
+<path d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" id="circlePath"></path>
+<text class="text-[8px] font-label fill-on-surface-variant uppercase tracking-widest">
+<textpath xlink:href="#circlePath">
+                                    Engineering Precision • Aesthetic Excellence • Scalable Code •
+                                </textpath>
+</text>
+</svg>
+<span class="material-symbols-outlined text-4xl text-primary">terminal</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content: Bento Grid Contact Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Contact Form Block -->
+<div class="lg:col-span-7 bg-surface-container-low rounded-xl p-8 md:p-12 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 blur-3xl rounded-full -mr-16 -mt-16"></div>
+<h2 class="font-headline text-3xl font-bold mb-10 text-on-surface">Transmission</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2 group/input">
+<label class="font-label text-sm text-on-surface-variant group-focus-within/input:text-secondary transition-colors">Project Name / Identity</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg p-4 font-body text-on-surface focus:ring-2 focus:ring-primary/20 placeholder:text-on-surface-variant/30 custom-ease" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2 group/input">
+<label class="font-label text-sm text-on-surface-variant group-focus-within/input:text-secondary transition-colors">Digital Address</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg p-4 font-body text-on-surface focus:ring-2 focus:ring-primary/20 placeholder:text-on-surface-variant/30 custom-ease" placeholder="hello@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2 group/input">
+<label class="font-label text-sm text-on-surface-variant group-focus-within/input:text-secondary transition-colors">The Brief</label>
+<textarea class="w-full bg-surface-container-lowest border-none rounded-lg p-4 font-body text-on-surface focus:ring-2 focus:ring-primary/20 placeholder:text-on-surface-variant/30 resize-none custom-ease" placeholder="Describe the architectural challenge..." rows="5"></textarea>
+</div>
+<div class="pt-4">
+<button class="group relative inline-flex items-center gap-3 bg-gradient-to-r from-primary to-primary-dim px-8 py-4 rounded-full text-on-primary-fixed font-headline font-bold text-lg kinetic-shadow custom-ease hover:scale-105 active:scale-95" type="submit">
+                            Initiate Sequence
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">send</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Sidebar Info Blocks -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<!-- Direct Contact Card -->
+<div class="bg-surface-container rounded-xl p-8 kinetic-shadow border border-outline-variant/10 group hover:border-primary/30 transition-colors custom-ease">
+<h3 class="font-label text-xs uppercase tracking-widest text-on-surface-variant mb-6">Direct Line</h3>
+<div class="flex items-center justify-between gap-4 p-4 bg-surface-container-lowest rounded-lg">
+<div class="truncate">
+<span class="font-headline text-lg font-bold text-on-surface">hello@codeandcraft.dev</span>
+</div>
+<button class="bg-surface-container-high p-2 rounded-lg text-primary hover:text-secondary hover:bg-surface-bright transition-all" title="Copy Email">
+<span class="material-symbols-outlined text-xl">content_copy</span>
+</button>
+</div>
+</div>
+<!-- Social/Platform Bento -->
+<div class="grid grid-cols-2 gap-4">
+<a class="bg-surface-container rounded-xl p-8 group hover:bg-surface-container-high custom-ease transition-all border border-transparent hover:border-outline-variant/50" href="#">
+<span class="material-symbols-outlined text-3xl text-secondary mb-4">terminal</span>
+<div class="font-headline font-bold text-lg">GitHub</div>
+<div class="font-label text-xs text-on-surface-variant">Source &amp; Repos</div>
+</a>
+<a class="bg-surface-container rounded-xl p-8 group hover:bg-surface-container-high custom-ease transition-all border border-transparent hover:border-outline-variant/50" href="#">
+<span class="material-symbols-outlined text-3xl text-primary mb-4">work</span>
+<div class="font-headline font-bold text-lg">LinkedIn</div>
+<div class="font-label text-xs text-on-surface-variant">Professional Network</div>
+</a>
+</div>
+<!-- Status Card -->
+<div class="glass-card rounded-xl p-8 border border-outline-variant/20 relative overflow-hidden">
+<div class="flex items-start gap-4">
+<div class="w-3 h-3 rounded-full bg-secondary animate-pulse mt-1.5"></div>
+<div>
+<p class="font-body text-on-surface leading-relaxed mb-4">
+                                Currently focusing on <span class="text-tertiary">Rust WASM</span> and <span class="text-secondary">Distributed Systems</span> projects. Open to architectural consulting.
+                            </p>
+<div class="flex gap-2">
+<span class="px-2 py-1 rounded bg-surface-container-highest text-[10px] font-label uppercase text-on-surface-variant tracking-wider">Berlin, DE</span>
+<span class="px-2 py-1 rounded bg-surface-container-highest text-[10px] font-label uppercase text-on-surface-variant tracking-wider">Remote OK</span>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-12 -right-12 opacity-5">
+<span class="material-symbols-outlined text-[160px]" style="font-variation-settings: 'FILL' 1;">language</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary CTA: Social Proof -->
+<section class="mt-32 pt-20 border-t border-outline-variant/10">
+<div class="text-center max-w-2xl mx-auto">
+<h3 class="font-headline text-2xl font-bold mb-4">Not ready for a briefing?</h3>
+<p class="font-body text-on-surface-variant mb-8">Follow the build logs and design explorations on my creative social channels.</p>
+<div class="flex justify-center gap-6">
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container hover:text-secondary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">code</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-[#0c0e12] tonal-shift-bg-surface-container-low border-t border-outline-variant/5">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="text-lg font-bold text-[#f6f6fc]">Code &amp; Craft</div>
+<div class="font-['Inter'] text-sm leading-relaxed text-[#f6f6fc]/60 text-center md:text-left">
+                © 2024 Code &amp; Craft. Built with Kinetic Precision.
+            </div>
+<div class="flex gap-6">
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-colors hover:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined">terminal</span>
+</a>
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-colors hover:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined">code</span>
+</a>
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-colors hover:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>

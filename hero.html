@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Code &amp; Craft | Harshit - Full Stack Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "tertiary-fixed-dim": "#cf82ff",
+            "surface-tint": "#b1a1ff",
+            "on-secondary": "#004352",
+            "on-secondary-fixed": "#003a47",
+            "surface-variant": "#23262c",
+            "on-tertiary-fixed-variant": "#5c008b",
+            "background": "#0c0e12",
+            "primary-container": "#a491ff",
+            "error-dim": "#d73357",
+            "secondary-container": "#00677e",
+            "tertiary-fixed": "#d896ff",
+            "primary-dim": "#7755ff",
+            "on-error-container": "#ffb2b9",
+            "outline": "#74757a",
+            "outline-variant": "#46484d",
+            "primary-fixed-dim": "#9680ff",
+            "on-tertiary-fixed": "#2a0043",
+            "secondary": "#00d2fd",
+            "on-secondary-fixed-variant": "#00586c",
+            "on-error": "#490013",
+            "secondary-fixed": "#79dfff",
+            "inverse-primary": "#613ae9",
+            "secondary-fixed-dim": "#1cd5ff",
+            "surface-container-lowest": "#000000",
+            "tertiary-dim": "#af25fe",
+            "tertiary": "#cc7aff",
+            "surface": "#0c0e12",
+            "secondary-dim": "#00c3eb",
+            "surface-container-highest": "#23262c",
+            "on-surface-variant": "#aaabb0",
+            "on-background": "#f6f6fc",
+            "surface-dim": "#0c0e12",
+            "inverse-on-surface": "#53555a",
+            "error": "#ff6e84",
+            "surface-container": "#171a1f",
+            "on-primary-container": "#230075",
+            "tertiary-container": "#aa19f9",
+            "on-surface": "#f6f6fc",
+            "surface-bright": "#292c32",
+            "error-container": "#a70138",
+            "surface-container-high": "#1d2025",
+            "surface-container-low": "#111318",
+            "on-tertiary": "#360055",
+            "inverse-surface": "#f9f9ff",
+            "on-primary": "#2f0095",
+            "on-tertiary-container": "#ffffff",
+            "on-primary-fixed-variant": "#2c008f",
+            "on-secondary-container": "#eefaff",
+            "primary": "#b1a1ff",
+            "on-primary-fixed": "#000000",
+            "primary-fixed": "#a491ff"
+          },
+          fontFamily: {
+            "headline": ["Space Grotesk"],
+            "body": ["Inter"],
+            "label": ["Manrope"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .glass-card {
+      background: rgba(35, 38, 44, 0.6);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .text-glow-primary {
+      text-shadow: 0 0 20px rgba(177, 161, 255, 0.3);
+    }
+    body {
+      background-color: #0c0e12;
+      color: #f6f6fc;
+      font-family: 'Inter', sans-serif;
+    }
+    .asymmetric-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 2rem;
+    }
+  </style>
+</head>
+<body class="bg-surface selection:bg-primary/30">
+<!-- Shared Component: TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-highest/60 backdrop-blur-xl">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black text-[#f6f6fc] tracking-tighter font-['Space_Grotesk']">
+        Harshit
+      </div>
+<div class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] font-bold tracking-tight">
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Projects</a>
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Stack</a>
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Experience</a>
+<a class="text-[#f6f6fc]/70 hover:text-[#f6f6fc] transition-colors hover:bg-[#f6f6fc]/5 px-3 py-1 rounded-lg" href="#">Contact</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary-fixed px-6 py-2 rounded-full font-label font-bold active:scale-95 transition-transform">
+        Resume
+      </button>
+</nav>
+</header>
+<main class="relative">
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center px-8 pt-32 pb-20 overflow-hidden relative">
+<!-- Background Kinetic Elements -->
+<div class="absolute top-[-10%] right-[-5%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-[10%] left-[-5%] w-[400px] h-[400px] bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto w-full asymmetric-grid">
+<div class="col-span-12 lg:col-span-8 flex flex-col items-start gap-8">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-3 px-4 py-1.5 rounded-full bg-surface-container-high text-secondary font-label text-sm font-semibold tracking-wide border border-outline-variant/20 w-fit">
+<span class="flex h-2 w-2 rounded-full bg-secondary animate-pulse"></span>
+            AVAILABLE FOR NEW CHALLENGES
+          </div>
+<div class="mt-4">
+<span class="text-4xl md:text-5xl font-headline font-black text-on-background tracking-tight">Harshit</span>
+<span class="block text-tertiary font-label font-bold uppercase tracking-[0.2em] text-xs mt-1">Full Stack Developer / Systems Architect</span>
+</div>
+</div>
+<div class="text-on-surface-variant font-label font-bold uppercase tracking-[0.3em] text-sm mb-2">Developer · Builder · Tinkerer</div><h1 class="text-6xl md:text-8xl font-headline font-black tracking-tighter leading-[0.9] text-on-background">Building <span class="text-primary text-glow-primary">Robust</span> Systems, One Line of <span class="italic font-light opacity-80">Code</span> at a Time.</h1>
+<p class="text-xl md:text-2xl font-body text-on-surface-variant max-w-2xl leading-relaxed">I like building things that live on the internet — mostly backends, APIs, and the kind of systems nobody sees but everything depends on.<br/><br/><span class="text-lg opacity-80">Currently obsessed with distributed systems, verification APIs, and making things unreasonably fast.</span></p>
+<div class="flex flex-wrap gap-6 mt-4">
+<button class="bg-gradient-to-r from-primary to-primary-dim px-8 py-4 rounded-full text-lg font-label font-bold text-on-primary-fixed shadow-lg hover:shadow-primary/20 transition-all active:scale-95">See what I've built ↓</button>
+<button class="group relative px-8 py-4 rounded-full text-lg font-label font-bold text-on-surface overflow-hidden border border-primary/30 hover:border-primary transition-colors active:scale-95">
+<span class="relative z-10">More about me</span>
+<div class="absolute inset-0 bg-primary/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Marquee / Tech Stack Section (Subtle Separation) -->
+<section class="py-12 bg-surface overflow-hidden border-y border-outline-variant/5">
+<div class="flex whitespace-nowrap gap-16 animate-infinite-scroll opacity-40 hover:opacity-100 transition-opacity">
+<div class="flex items-center gap-4 text-2xl font-headline font-bold text-on-surface-variant tracking-widest uppercase">
+<span class="material-symbols-outlined text-primary" data-weight="fill">terminal</span> FULL STACK DEVELOPMENT
+        </div>
+<div class="flex items-center gap-4 text-2xl font-headline font-bold text-on-surface-variant tracking-widest uppercase">
+<span class="material-symbols-outlined text-secondary" data-weight="fill">token</span> SYSTEM ARCHITECTURE
+        </div>
+<div class="flex items-center gap-4 text-2xl font-headline font-bold text-on-surface-variant tracking-widest uppercase">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">developer_mode_tv</span> UI/UX ENGINEERING
+        </div>
+<div class="flex items-center gap-4 text-2xl font-headline font-bold text-on-surface-variant tracking-widest uppercase">
+<span class="material-symbols-outlined text-primary" data-weight="fill">database</span> DATA MODELING
+        </div>
+<!-- Duplicate for loop effect -->
+<div class="flex items-center gap-4 text-2xl font-headline font-bold text-on-surface-variant tracking-widest uppercase">
+<span class="material-symbols-outlined text-primary" data-weight="fill">terminal</span> FULL STACK DEVELOPMENT
+        </div>
+<div class="flex items-center gap-4 text-2xl font-headline font-bold text-on-surface-variant tracking-widest uppercase">
+<span class="material-symbols-outlined text-secondary" data-weight="fill">token</span> SYSTEM ARCHITECTURE
+        </div>
+</div>
+</section>
+<!-- Asymmetric About Me / Experience Section -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto asymmetric-grid">
+<div class="col-span-12 lg:col-span-5 order-2 lg:order-1">
+<div class="relative inline-block">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary/30"></div>
+<img alt="Developer portrait" class="rounded-xl grayscale hover:grayscale-0 transition-all duration-500 w-full aspect-[4/5] object-cover" data-alt="Professional portrait of a developer in a modern dark setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN5FcD8D32tiwe0VFbYNj043Cp_orBnk4Kx6026Zj0Zz6vNK2m85DysEjazV_LsW6ZNcfE7_uh6OkIQDEOJDL6CU4lbYTb-U3aSPazzIeYR9IHwwcc-qXPy0m7xv9RaAOPRSNyp4FTwavOY57F7dtpTjD-S-Y3T_jQ8LdQ83GCD8ntwttLhyn8QlqJARtveBfIHHBgXiylt8RDVnMXit8_3PLff23xige6knj1v-iRCYSwKVfg12Ku1lZQnvmhPJ3NG3b24zit_HF6"/>
+<div class="absolute -bottom-6 -right-6 p-6 bg-primary rounded-xl text-on-primary-fixed font-headline font-black text-4xl">
+              10+
+              <span class="block text-sm font-label font-bold uppercase tracking-tighter opacity-80">Years EXP</span>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-7 order-1 lg:order-2 flex flex-col justify-center space-y-10">
+<div>
+<h2 class="text-5xl font-headline font-bold leading-tight">I bridge the gap between complex logic and <span class="text-tertiary">human experience.</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 font-body text-on-surface-variant">
+<p class="leading-relaxed">
+              My approach is architectural. I don't just write code; I design systems that are scalable, maintainable, and inherently intuitive. Every pixel is intentional, and every function is optimized for peak performance.
+            </p>
+<p class="leading-relaxed">
+              Based in the intersection of design and data, I've spent a decade refining my craft across fintech, deep-tech startups, and creative agencies, bringing a unique editorial eye to technical challenges.
+            </p>
+</div>
+<div class="flex gap-12 pt-4">
+<div>
+<div class="text-3xl font-headline font-bold text-primary">50+</div>
+<div class="text-sm font-label text-on-surface-variant uppercase tracking-widest">Projects Shipped</div>
+</div>
+<div>
+<div class="text-3xl font-headline font-bold text-secondary">15k</div>
+<div class="text-sm font-label text-on-surface-variant uppercase tracking-widest">Commits Made</div>
+</div>
+<div>
+<div class="text-3xl font-headline font-bold text-tertiary">100%</div>
+<div class="text-sm font-label text-on-surface-variant uppercase tracking-widest">Client Success</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared Component: Footer -->
+<footer class="bg-[#0c0e12] w-full py-12 px-8 border-t border-outline-variant/5">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="text-lg font-bold text-[#f6f6fc] font-headline">
+        Harshit
+      </div>
+<p class="font-['Inter'] text-sm leading-relaxed text-[#f6f6fc]/60 text-center md:text-left">
+        © 2024 Harshit. Built with Kinetic Precision.
+      </p>
+<div class="flex gap-6">
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-all hover:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">terminal</span>
+</a>
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-all hover:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">code</span>
+</a>
+<a class="text-[#f6f6fc]/40 hover:text-[#00d2fd] transition-all hover:translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+</footer>
+<style>
+    @keyframes infinite-scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    .animate-infinite-scroll {
+      animation: infinite-scroll 40s linear infinite;
+    }
+  </style>
+</body></html>
